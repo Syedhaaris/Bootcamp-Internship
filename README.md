@@ -1,8 +1,8 @@
 # Spring Boot Student Profile & Task Management API
 
 ## Author
-**Name:** Mohd Abdul Rehman Iqbal  
-**Roll No:** 160923733008  
+**Name:** Syed Haaris
+**Roll No:** 160923733044  
 
 ---
 
